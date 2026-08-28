@@ -1,0 +1,51 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <nav
+      th:fragment="navbar"
+      class="navbar navbar-expand-lg navbar-dark sticky-top"
+    >
+      <div class="container-fluid px-4">
+        <a class="navbar-brand fw-bold" th:href="@{/}">
+          <i class="bi bi-cpu-fill me-2"></i>Métodos Numéricos
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" th:href="@{/raices}">
+                <i class="bi bi-diagram-3-fill me-1"></i>Raíces de Ecuaciones</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" th:href="@{/sistemas-lineales}">
+                <i class="bi bi-grid-3x3-gap-fill me-1"></i>Sistemas Lineales</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" th:href="@{/sistemas-no-lineales}">
+                <i class="bi bi-share-fill me-1"></i>Sistemas No Lineales</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" th:href="@{/ajuste-curvas}">
+                <i class="bi bi-graph-up me-1"></i>Ajuste de Curvas</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" th:href="@{/derivacion}">
+                <i class="bi bi-slash-lg me-1"></i>Derivación</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" th:href="@{/integracion}">
+                <i class="bi bi-union me-1"></i>Integración</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </body>
+</html>

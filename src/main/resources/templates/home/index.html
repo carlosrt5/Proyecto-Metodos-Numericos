@@ -1,0 +1,112 @@
+<!doctype html>
+<html
+  xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{layout/base :: layout(~{::title}, ~{::section})}"
+>
+  <head>
+    <title>Métodos Numéricos</title>
+  </head>
+  <body>
+    <section class="container my-4">
+
+      <div class="hero mb-5">
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <h1 class="display-6 mb-3">Sistema Web de Métodos Numéricos</h1>
+            <p class="lead mb-0 opacity-75">
+              Resuelve raíces de ecuaciones, sistemas lineales y no lineales,
+              ajuste de curvas, derivación e integración numérica con
+              procedimientos paso a paso.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <a th:href="@{/raices}" class="hero-link-card">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body">
+                <div class="hero-icon"><i class="bi bi-diagram-3-fill"></i></div>
+                <h5 class="card-title">Raíces de Ecuaciones</h5>
+                <p class="card-text text-muted small mb-0">
+                  Bisección, regla falsa, punto fijo, Newton-Raphson, secante y secante modificada.
+                </p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a th:href="@{/sistemas-lineales}" class="hero-link-card">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body">
+                <div class="hero-icon"><i class="bi bi-grid-3x3-gap-fill"></i></div>
+                <h5 class="card-title">Sistemas Lineales</h5>
+                <p class="card-text text-muted small mb-0">
+                  Determinantes, eliminación gaussiana, Gauss-Jordan, Jacobi y Gauss-Seidel.
+                </p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a th:href="@{/sistemas-no-lineales}" class="hero-link-card">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body">
+                <div class="hero-icon"><i class="bi bi-share-fill"></i></div>
+                <h5 class="card-title">Sistemas No Lineales</h5>
+                <p class="card-text text-muted small mb-0">
+                  Punto fijo y Newton-Raphson para sistemas de ecuaciones no lineales.
+                </p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a th:href="@{/ajuste-curvas}" class="hero-link-card">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body">
+                <div class="hero-icon"><i class="bi bi-graph-up"></i></div>
+                <h5 class="card-title">Ajuste de Curvas</h5>
+                <p class="card-text text-muted small mb-0">
+                  Regresión lineal, polinomial y múltiple, Lagrange y diferencias divididas.
+                </p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a th:href="@{/derivacion}" class="hero-link-card">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body">
+                <div class="hero-icon"><i class="bi bi-slash-lg"></i></div>
+                <h5 class="card-title">Derivación</h5>
+                <p class="card-text text-muted small mb-0">
+                  Diferenciación numérica de funciones.
+                </p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <a th:href="@{/integracion}" class="hero-link-card">
+            <div class="card h-100 shadow-sm border-0">
+              <div class="card-body">
+                <div class="hero-icon"><i class="bi bi-union"></i></div>
+                <h5 class="card-title">Integración</h5>
+                <p class="card-text text-muted small mb-0">
+                  Trapecio, Simpson 1/3, Simpson 3/8 e integración múltiple.
+                </p>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
