@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{layout/base :: layout(~{::title}, ~{::section})}">
+<head>
+    <title>Unidad IV.- Sistemas de Ecuaciones No Lineales</title>
+</head>
+<body>
+    <section class="container my-4">
+        <div class="card shadow-sm border-0">
+            <div class="card-header bg-dark text-white">
+                <h3 class="mb-0">
+                    <i class="bi bi-share-fill me-2"></i>Unidad IV.- Sistemas de Ecuaciones No Lineales
+                </h3>
+            </div>
+            <div class="card-body">
+                <p class="lead text-muted">
+                    Resolución de sistemas de dos ecuaciones no lineales mediante métodos iterativos.
+                </p>
+                <hr />
+                <div class="row g-4 mt-2">
+                    <div class="col-md-6">
+                        <div class="card h-100 border-primary shadow-sm">
+                            <div class="card-header bg-primary text-white fw-bold">
+                                <i class="bi bi-arrow-repeat me-2"></i>Métodos Iterativos
+                            </div>
+                            <div class="list-group list-group-flush">
+                                <a th:href="@{/sistemas-no-lineales/punto-fijo}"
+                                   class="list-group-item list-group-item-action d-flex align-items-center">
+                                    <i class="bi bi-arrow-repeat me-2 text-primary"></i>
+                                    Iteración de Punto Fijo
+                                </a>
+                                <a th:href="@{/sistemas-no-lineales/newton-raphson}"
+                                   class="list-group-item list-group-item-action d-flex align-items-center">
+                                    <i class="bi bi-graph-up-arrow me-2 text-primary"></i>
+                                    Newton-Raphson
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
